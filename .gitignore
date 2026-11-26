@@ -1,0 +1,10 @@
+.DS_Store
+.vscode/
+main
+a.out
+*.exe
+*.o
+.env
+.env.*
+railway_reservations.txt
+railway_temp.txt
